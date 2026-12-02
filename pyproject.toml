@@ -35,6 +35,9 @@ tests = [
 typecheck = [
     "ty",
 ]
+vspect = [
+    "vspect",
+]
 
 ## TOOLS
 

@@ -52,7 +52,7 @@ You'll need:
 Install with [uv](https://docs.astral.sh/uv/):
 
 ```sh
-uv tool install git+https://github.com/jayqi/git-janitor
+uv tool install git-janitor
 ```
 
 Because the executable is named `git-janitor`, git runs it as a subcommand: `git janitor ...`.

@@ -118,6 +118,9 @@ tests = [
 typecheck = [
     { name = "ty" },
 ]
+vspect = [
+    { name = "vspect" },
+]
 
 [package.metadata]
 requires-dist = [
@@ -139,6 +142,7 @@ tests = [
     { name = "pytest-cov" },
 ]
 typecheck = [{ name = "ty" }]
+vspect = [{ name = "vspect" }]
 
 [[package]]
 name = "iniconfig"
@@ -312,4 +316,16 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/03/51/d33db42cc72ffd8c30777547b42d01f0cbf9d95a770457698d0174b3ed71/typer-0.27.3.tar.gz", hash = "sha256:d0396f770a560ab1b0a8504e13b5f254b728cedb05c61cf0359e944e50ce8901", size = 205303, upload-time = "2026-10-06T17:24:16.61Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/07/ea/2e31b67051e91a133189e9c000c222502ddc6969856416de0d095de4c0b0/typer-0.27.3-py3-none-any.whl", hash = "sha256:e50022f28b82a86313e54501317a1db64bf8f8d036ff8cfe5ca7e47675454aff", size = 123312, upload-time = "2026-10-06T17:24:15.054Z" },
+]
+
+[[package]]
+name = "vspect"
+version = "0.1.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "packaging" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/3a/eb/f8bde53d0f61f427120cea0748e2f8d1c207c154d1225741598db5ec2bc6/vspect-0.1.0.tar.gz", hash = "sha256:0ad0883f7340c8f792c84327801817c42c931f3fa06026d7b01dd2b7011926e5", size = 10928, upload-time = "2025-02-12T04:40:50.642Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e5/12/e585733ed53769a67cc5ec56a76888cd2f47957782b162e70a75a70d8311/vspect-0.1.0-py3-none-any.whl", hash = "sha256:5b99f08ca505ed35a35ddbebb949ab409a4048c50eb99e7e7dd5f085b5d05f83", size = 7620, upload-time = "2025-02-12T04:40:49.327Z" },
 ]
