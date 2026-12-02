@@ -45,14 +45,17 @@ git-janitor only deletes what you could get back from GitHub. A branch can be de
 
 You'll need:
 
+- Python 3.14 or newer
 - `git` 2.36 or newer
 - GitHub's [`gh` CLI](https://cli.github.com/), installed and logged in
 - A repository whose `origin` remote is on GitHub
 
-Install with [uv](https://docs.astral.sh/uv/):
+git-janitor is available on [PyPI](https://pypi.org/project/git-janitor/). You can use any package manager that installs from PyPI, but we recommend one made for installing command-line tools, like [uv](https://docs.astral.sh/uv/) or [pipx](https://pipx.pypa.io/):
 
 ```sh
 uv tool install git-janitor
+# or
+pipx install git-janitor
 ```
 
 Because the executable is named `git-janitor`, git runs it as a subcommand: `git janitor ...`.
